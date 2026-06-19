@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Relatório SARESP</title>
+    <meta name="description" content="Painel de resultados SARESP 2025">
+</head>
+<body>
+
+    <div class="app-shell">
+        <header class="topbar">
+            <div class="title">
+                <div class="logo">●</div>
+                <div>
+                    <h1>Comissão Setorial de Bonificação por Resultados do CETEPS</h1>
+                    <div class="subtitle">Relatório 2025</div>
+                </div>
+            </div>
+            <div class="period">Período Avaliado<br><strong>01/01/2025 - 31/12/2025</strong></div>
+        </header>
+
+        <!-- filtro logo abaixo do titulo -->
+        <div class="controls-row" style="padding:0 28px 18px 28px;">
+            <label class="select-label" for="escola">Escola</label>
+            <div class="custom-select" style="max-width:360px;">
+                <select id="escola">
+                    <option>ETEC DE TABOÃO DA SERRA</option>
+                    <option>ETEC - OUTRA</option>
+                    <option>ESCOLA MUNICIPAL</option>
+                </select>
+            </div>
+        </div>
+
+        <main class="container">
+            <section class="grid">
+                <div class="card card-1">
+                    <div class="card-icon">A</div>
+                    <h2>SARESP - Língua Portuguesa</h2>
+                    <p class="meta">Meta: <span id="meta-port">xxxx</span></p>
+                </div>
+                <div class="card card-2">
+                    <div class="card-icon">≡</div>
+                    <h2>SARESP - Matemática</h2>
+                    <p class="meta">Meta: <span id="meta-mat">xxxx</span></p>
+                </div>
+
+                <div class="summary">
+                    <div class="summary-block">
+                            <h3>Língua Portuguesa - Acertos</h3>
+                            <table>
+                                <tr><td>Q1</td><td id="pt-q1-count">0</td><td id="pt-q1-x">x</td></tr>
+                                <tr><td>Q2</td><td id="pt-q2-count">0</td><td id="pt-q2-x">x</td></tr>
+                                <tr><td>Q3</td><td id="pt-q3-count">0</td><td id="pt-q3-x">x</td></tr>
+                                <tr><td>Q4</td><td id="pt-q4-count">0</td><td id="pt-q4-x">x</td></tr>
+                            </table>
+                        </div>
+                    <div class="summary-block">
+                        <h3>Matemática - Acertos</h3>
+                        <table>
+                            <tr><td>Q1</td><td id="mt-q1-count">0</td><td id="mt-q1-x">x</td></tr>
+                            <tr><td>Q2</td><td id="mt-q2-count">0</td><td id="mt-q2-x">x</td></tr>
+                            <tr><td>Q3</td><td id="mt-q3-count">0</td><td id="mt-q3-x">x</td></tr>
+                            <tr><td>Q4</td><td id="mt-q4-count">0</td><td id="mt-q4-x">x</td></tr>
+                        </table>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
